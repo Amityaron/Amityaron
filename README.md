@@ -45,11 +45,11 @@ Nonparametric statistics, Generalized Linear Models)  <br />
 
 ### 👩‍💻 Data Science Public Projects
 ###  [Quantitative Finance-Option-calculator](https://github.com/Amityaron/Option-calculator)
-###  [recruitment_chatbot-multi-agents-system](https://github.com/Amityaron/recruitment_chatbot)
+###  [Recruitment_chatbot-multi-agents-system](https://github.com/Amityaron/recruitment_chatbot)
 ###  [Telegram_chat_bot-with-LLM](https://github.com/Amityaron/Telegram_chat_bot)
 ###  [Quantitative-Algotrade-Momentum](https://github.com/Amityaron/Momentum)
 ###  [Web-Scrapping-with-LLM](https://github.com/Amityaron/Web-Scrapping-with-LLM)
-###  [customer-churn-classification](https://github.com/Amityaron/customer-churn-classifi-cation)
+###  [Customer-churn-classification](https://github.com/Amityaron/customer-churn-classifi-cation)
 ###  [Anomaly-detection-Option-price in stock market](https://github.com/Amityaron/Anomaly-detection-Option-price-)
 ###  [Data-Science-for-Finance](https://github.com/Amityaron/Data-Science-for-Finance/tree/main)
 ###  [Optimize-Gradient-Descent-Learning-Rate](https://github.com/Amityaron/Optimize-Gradient-Descent-Learning-Rate/tree/main)	
