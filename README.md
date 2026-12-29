@@ -47,7 +47,7 @@ Nonparametric statistics, Generalized Linear Models)  <br />
 ###  [Quantitative Finance-Option-calculator](https://github.com/Amityaron/Option-calculator)
 ###  [Telegram_chat_bot-with-LLM](https://github.com/Amityaron/Telegram_chat_bot)
 ###  [Quantitative-Algotrade-Momentum](https://github.com/Amityaron/Momentum)
-###  [Web-Scrapping-with-LLMm](https://github.com/Amityaron/Web-Scrapping-with-LLM)
+###  [Web-Scrapping-with-LLM](https://github.com/Amityaron/Web-Scrapping-with-LLM)
 ###  [customer-churn-classification](https://github.com/Amityaron/customer-churn-classifi-cation)
 ###  [Anomaly-detection-Option-price in stock market](https://github.com/Amityaron/Anomaly-detection-Option-price-)
 ###  [Data-Science-for-Finance](https://github.com/Amityaron/Data-Science-for-Finance/tree/main)
